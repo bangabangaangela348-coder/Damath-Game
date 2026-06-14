@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Educational Game: Damath Integers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="game-wrapper">
+        <h2>🧮 Damath Integers: Student vs. Computer</h2>
+        
+        <div id="scoreboard">
+            <div class="score-box player-box">
+                <span class="score-label">👦 Your Score</span>
+                <span id="player-score" class="score-val">0</span>
+            </div>
+            <div class="score-box turn-box">
+                <span id="turn-indicator">Your Turn</span>
+            </div>
+            <div class="score-box computer-box">
+                <span class="score-label">🤖 Computer Score</span>
+                <span id="computer-score" class="score-val">0</span>
+            </div>
+        </div>
+        
+        <canvas id="damathCanvas"></canvas>
+
+        <div id="game-controls">
+            <p id="game-status">Click a blue chip, then click an available yellow dot to move.</p>
+            <button id="reset-btn" onclick="resetGame()">Restart Match</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
